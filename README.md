@@ -14,7 +14,7 @@ Erasmus University student and founder of SkillMix
 
 ## Current Work
 - Leading SkillMix product development and AI automations.
-- Building ML models for traffic control, forecasting, and image classification.
+- Building Synolon: a data layer that will redefine how consultancies and agencies use data.
 
 ## Tech Stack
 <p>
