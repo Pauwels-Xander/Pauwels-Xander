@@ -2,19 +2,20 @@
 
 <p align="center">
 <strong>Data science • Machine learning • Econometrics • Operations research</strong><br>
-Erasmus University student and founder of SkillMix
+Erasmus University econometrics & OR student and founder of SkillMix
 </p>
 
 ---
 
 ## About Me
 - Focused on applied ML, optimization and building practical solutions.
-- Interested in AI for SMEs, automation, and scalable workflows.
-- Experience in reinforcement learning, simulation, quantitative finance, NLP, and traffic optimization.
+- Interested in AI, knowledge graphs, automation, and scalable workflows.
+- Experience in reinforcement learning, simulation, quantitative finance, ML, NLP, and econometrics.
 
 ## Current Work
 - Leading SkillMix product development and AI automations.
 - Building Synolon: a data layer that will redefine how consultancies and agencies use data.
+- Building DECADE: Adversarial reinforcement learning for resilience in dependency networks.
 
 ## Tech Stack
 <p>
@@ -23,6 +24,8 @@ Erasmus University student and founder of SkillMix
 </p>
 
 ## Selected Public Projects
+- **[DECADE](https://github.com/Pauwels-Xander/DECADE)**  
+  AI agents attack and defend a simulated software ecosystem. (Under construction March-April) 
 
 - **[Financial Chatbot](https://github.com/Pauwels-Xander/Financial-Chatbot)**  
   Simple chatbot answering financial questions using rule-based logic and data retrieval.
@@ -44,4 +47,4 @@ Erasmus University student and founder of SkillMix
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/pauwels-xander/  
-- Business Email: xander@skillmix.nl
+- Business Email: xander@skillmix.eu
