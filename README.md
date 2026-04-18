@@ -24,8 +24,8 @@ Erasmus University econometrics & OR student and founder of SkillMix
 </p>
 
 ## Selected Public Projects
-- **[DECADE](https://github.com/Pauwels-Xander/DECADE)**  
-  AI agents attack and defend a simulated software ecosystem. (Under construction March-April) 
+- **[Cascading-RL](https://github.com/Pauwels-Xander/DECADE)**  
+  Controlled research codebase for budget-constrained recovery on networks under cascading failures.  
 
 - **[Financial Chatbot](https://github.com/Pauwels-Xander/Financial-Chatbot)**  
   Simple chatbot answering financial questions using rule-based logic and data retrieval.
