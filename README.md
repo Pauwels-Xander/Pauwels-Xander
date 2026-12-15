@@ -14,8 +14,7 @@ Erasmus University econometrics & OR student and founder of SkillMix
 
 ## Current Work
 - Leading SkillMix product development and AI automations.
-- Building Synolon: a data layer that will redefine how consultancies and agencies use data.
-- Building DECADE: Adversarial reinforcement learning for resilience in dependency networks.
+- Building **[SkillMix Brain](https://github.com/SkillMix/Brain)**  
 
 ## Tech Stack
 <p>
@@ -47,4 +46,4 @@ Erasmus University econometrics & OR student and founder of SkillMix
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/pauwels-xander/  
-- Business Email: xander@skillmix.eu
+- Business Email: xander@skillmix.com
