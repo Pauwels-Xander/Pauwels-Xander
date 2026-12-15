@@ -18,7 +18,7 @@ Erasmus University econometrics & OR student and founder of SkillMix
 
 ## Tech Stack
 <p>
-<strong>Languages:</strong> Python, R<br>
+<strong>Languages:</strong> Python, R, JavaScript<br>
 <strong>Skills:</strong> ML, econometrics, optimization, RL, simulation, OR tools
 </p>
 
