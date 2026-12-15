@@ -13,7 +13,7 @@ Erasmus University econometrics & OR student and founder of SkillMix
 - Experience in reinforcement learning, simulation, quantitative finance, ML, NLP, and econometrics.
 
 ## Current Work
-- Leading SkillMix product development and AI automations.
+- Leading **[SkillMix](https://www.skillmix.com)** product development and AI automations.
 - Building **[SkillMix Brain](https://github.com/SkillMix/Brain)**  
 
 ## Tech Stack
